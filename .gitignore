@@ -1,3 +1,5 @@
+# Ignorar project.md
+project.md
 HELP.md
 # Java
 *.class
@@ -36,41 +38,41 @@ Thumbs.db
 # Logs
 *.log
 
-# Environment files
+# Variables de entorno
 .env
 .env.*
 
-# Sensitive files
+# Archivos sensibles
 application-local.properties
 
-# Others
+# Otros
 *.swp
 *.swo
 
-# Exclude test output
+# Excluir salida de pruebas
 /test-classes/
 
-# Exclude generated sources
+# Excluir fuentes generadas
 /generated-sources/
 /generated-test-sources/
 
-# Exclude database files
+# Excluir archivos de base de datos
 *.h2.db
 *.mv.db
 
-# Exclude user-specific files
+# Excluir archivos específicos del usuario
 *.user
 *.tmp
 
-# Exclude backup files
+# Excluir archivos de respaldo
 *~
 
-# Exclude credentials
+# Excluir credenciales
 *.key
 *.pem
 *.crt
 *.p12
 *.jks
 
-# Exclude example env files from ignore
+# Excluir archivos de ejemplo de variables de entorno
 !.env.example
